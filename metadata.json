@@ -1,0 +1,6 @@
+{
+  "name": "Daily Quran Card",
+  "description": "A beautifully designed, multilingual daily Quran verse card with 3D flip architecture, audio recitations, and adaptive aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
